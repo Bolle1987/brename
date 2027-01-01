@@ -1,0 +1,33 @@
+# Copyright (c) 2027 Bolle - https://github.com/Bolle1987
+[package]
+name = "brename"
+version = "0.99.0"
+edition = "2021"
+description = "Renames many files at once with a preview of every new name"
+license = "GPL-3.0-only"
+publish = false
+
+[dependencies]
+ring = "0.17"
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+eframe = { version = "0.38", default-features = false, features = ["glow", "clipboard"] }
+egui_extras = { version = "0.38", default-features = false, features = ["svg"] }
+rfd = "0.18"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+windows-recycle = { path = "crates/windows-recycle" }
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Globalization", "Win32_Graphics_Gdi", "Win32_Networking_WinHttp", "Win32_Security_Cryptography", "Win32_Storage_FileSystem", "Win32_System_Com", "Win32_System_EventLog", "Win32_System_IO", "Win32_System_Ioctl", "Win32_System_LibraryLoader", "Win32_System_Registry", "Win32_System_Time", "Win32_UI_Controls", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+winit = { version = "0.30", default-features = false }
+
+[build-dependencies]
+embed-resource = "3.0"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+

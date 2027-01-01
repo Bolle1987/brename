@@ -1,0 +1,24 @@
+Copyright lines (SPDX-FileCopyrightText) from the source files of enum-map 3.1.0 and enum-map-derive 1.0.1;
+the repository keeps them there instead of in the licence files (REUSE).
+
+2017 - 2022 Kamila Borowska <kamila@borowska.pw>
+2017 - 2022 Luna Borowska <luna@borowska.pw>
+2017 - 2023 Luna Borowska <luna@borowska.pw>
+2017 - 2026 Luna Borowska <luna@borowska.pw>
+2018 - 2023 Luna Borowska <luna@borowska.pw>
+2018 hcpl <hcpl.prog@gmail.com>
+2019 Riey <creeper844@gmail.com>
+2019 mara <vmedea@protonmail.com>
+2020 Amanieu d'Antras <amanieu@gmail.com>
+2021 - 2022 Luna Borowska <luna@borowska.pw>
+2021 - 2023 Luna Borowska <luna@borowska.pw>
+2021 Alex Sayers <alex@asayers.com>
+2021 Bruno Corrêa Zimmermann <brunoczim@gmail.com>
+2021 Dietrich <dietrich@teilgedanken.de>
+2021 micycle
+2022 Cass Fridkin <cass@cloudflare.com>
+2022 Luna Borowska <luna@borowska.pw>
+2022 Mateusz Kowalczyk <fuuzetsu@fuuzetsu.co.uk>
+2022 philipp <descpl@yahoo.de>
+2023 Nicolas Carranza <nicarran@yandex.com>
+2024 +merlan #flirora <uruwi@protonmail.com>

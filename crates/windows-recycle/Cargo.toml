@@ -1,0 +1,13 @@
+# Copyright (c) 2027 Bolle - https://github.com/Bolle1987
+[package]
+name = "windows-recycle"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+publish = false
+
+[features]
+restore = []
+
+[dependencies]
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Globalization", "Win32_Storage_FileSystem", "Win32_System_Com", "Win32_UI_Shell"] }
